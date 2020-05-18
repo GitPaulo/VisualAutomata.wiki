@@ -25,7 +25,7 @@ Verify that you are in the main view of the application and follow these steps t
 1. Click the pulsating toolbox button on the top right of the screen.
 2. Navigate to the Loader tab (if not already there).
 3. Select DFA
-4. Enter the alphabet as a string "1,0" (without ""). This means the machine will accept symbols "1" and "2".
+4. Enter the alphabet as a string "1,0" (without ""). This means the machine will accept characters (symbols) "1" and "0".
 5. Name your start state.
 6. Click the load button.
 7. CTRL + MOUSE_RIGHT_CLICK to open the QuickBuilder menu,
