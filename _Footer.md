@@ -24,16 +24,16 @@ Verify that you are in the main view of the application and follow these steps t
 
 1. Click the pulsating toolbox button on the top right of the screen.
 2. Navigate to the Loader tab (if not already there).
-3. Select DFA
+3. Select DFA.
 4. Enter the alphabet as a string "1,0" (without ""). This means the machine will accept characters (symbols) "1" and "0".
 5. Name your start state.
 6. Click the load button.
-7. CTRL + MOUSE_RIGHT_CLICK to open the QuickBuilder menu,
+7. CTRL + MOUSE_RIGHT_CLICK to open the QuickBuilder menu.
 8. Add as many states and transitions you want by following the instructions on the prompts.
 9. Click the toolbox button once again.
 10. Navigate towards the Acceptor tab.
 11. Inspect the machine details and confirm they are correct.
 12. Write your input string and click the run button.
-13. Watch the animation unfold!.
+13. Watch the animation unfold!
 
 
